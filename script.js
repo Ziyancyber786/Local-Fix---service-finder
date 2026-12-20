@@ -358,7 +358,7 @@ state.dashTab = null;
 auth.seedBusinessAccounts = function () {
     if (!this.findUser('owner@localfix.com')) {
         const owner = this.createUser({
-            name: 'Aditya (Owner)',
+            name: 'Dr.Doom (Owner)',
             email: 'owner@localfix.com',
             phone: '9000012345',
             password: 'owner1234',
